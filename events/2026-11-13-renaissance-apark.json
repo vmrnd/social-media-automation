@@ -1,0 +1,35 @@
+{
+  "organizer": "federico-and-tango",
+  "type": "show",
+  "category": "Open Mic",
+  "title": {
+    "en": "Kiremico Open Mic — Renaissance aPark",
+    "zh": "Kiremico 开放麦 · 复兴 Renaissance aPark"
+  },
+  "blurb": {
+    "en": "Kiremico's open mic at Renaissance aPark in Meilin — instruments provided, free entry, 8pm.",
+    "zh": "Kiremico 开放麦 @ 梅林复兴 Renaissance Apark：乐器提供，免费入场，晚上 8 点。"
+  },
+  "body": {
+    "en": "**Kiremico open mic at Renaissance aPark 复兴**, inside the APARK Shenzhen Digital Art Park in Meilin.\n\n- **20:00** — music starts\n- Free entry — minimum one drink or food\n- Instruments provided — show up empty-handed\n- All levels welcome\n\nSign up on WeChat: **federll**.\n\n**Renaissance aPark** — L1-01, APARK Shenzhen Digital Art Park, No. 9 Meili Road, Xiamei Community, Meilin, Futian\n深圳市福田区梅林街道下梅社区梅丽路9号APARK深圳数字艺术公园L1-01",
+    "zh": "**Kiremico 开放麦 @ 复兴 Renaissance Apark**，位于梅林的 APARK 深圳数字艺术公园。\n\n- **20:00** 开始\n- 免费入场，最低消费一份饮品或食物\n- 乐器提供，空手来就行\n- 新手老手都欢迎\n\n微信报名：**federll**\n\n**Renaissance aPark** — 深圳市福田区梅林街道下梅社区梅丽路9号APARK深圳数字艺术公园L1-01"
+  },
+  "venue": "renaissance-apark-xiameilin",
+  "startsAt": "2026-11-13 20:00",
+  "priceText": "Free (min. 1 drink/food)",
+  "isFree": true,
+  "langs": ["English", "Chinese"],
+  "join": {
+    "methods": [
+      { "how": "wechat_contact", "wechatId": "federll", "note": "Add the host on WeChat to sign up" },
+      { "how": "walk_in", "note": "No ticket needed — minimum one drink or food" }
+    ],
+    "pay": "Free entry — minimum one drink or food"
+  },
+  "show": {
+    "format": "bar",
+    "doors": "20:00",
+    "bill": [{ "name": "Federico & Tango", "role": "Host" }],
+    "sale": { "status": "free" }
+  }
+}

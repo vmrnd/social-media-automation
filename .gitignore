@@ -1,0 +1,23 @@
+# secrets
+.env
+
+# macOS
+.DS_Store
+
+# scratch / python
+*.tmp
+*.log
+__pycache__/
+*.pyc
+
+# ---------------------------------------------------------------------------
+# Large media — kept on disk, deliberately not in git (keeps the repo lean).
+# A fresh clone gets the text/scripts/events only; drop your own media in.
+# ---------------------------------------------------------------------------
+# Raw camera photos (10–30 MB each)
+assets/photos/
+# Full-resolution posters (1.5–5 MB each)
+assets/posters/
+social/xhs/posters/
+# Full-size post images; the 1600px images/web/ versions are tracked instead
+social/quhuo/**/images/*.jpg

@@ -1,0 +1,53 @@
+{
+  "organizer": "federico-and-tango",
+  "type": "show",
+  "category": "Open Mic",
+  "tags": [],
+  "title": {
+    "en": "Kiremico Open Mic — CallOutStore",
+    "zh": "Kiremico 开放麦 · CallOutStore"
+  },
+  "blurb": {
+    "en": "Kiremico's Sunday open mic at CallOutStore, Futian Cultural Center — instruments provided, ¥50 with a drink, 6pm till late.",
+    "zh": "Kiremico 周日开放麦 @ 福田文化馆 CallOutStore：乐器提供，50 元含一杯饮品，晚上 6 点到深夜。"
+  },
+  "body": {
+    "en": "**Kiremico open mic at CallOutStore**, at the Futian Cultural Center's Menggongchang.\n\n- **18:00** — music starts, until late\n- **¥50** entry — includes one drink\n- Instruments provided — show up empty-handed\n- Professional photos taken\n- All levels welcome\n\nSign up on WeChat: **federll**.\n\n**CallOutStore** — West side of Menggongchang, Futian Cultural Center, No. 8 Jingtian Road, Futian (opposite Xiangmei Market)\n深圳市福田区景田路8号福田文化馆·梦工场西侧（香梅市场正对面）",
+    "zh": "**Kiremico 开放麦 @ CallOutStore**，福田文化馆·梦工场。\n\n- **18:00** 开始，一直到深夜\n- **50 元**入场，含一杯饮品\n- 乐器提供，空手来就行\n- 专业摄影师拍照\n- 新手老手都欢迎\n\n微信报名：**federll**\n\n**CallOutStore** — 深圳市福田区景田路8号福田文化馆·梦工场西侧（香梅市场正对面）"
+  },
+  "venue": "calloutstore",
+  "startsAt": "2026-11-29 18:00",
+  "priceText": "¥50 incl. 1 drink",
+  "isFree": false,
+  "langs": ["English", "Chinese"],
+  "join": {
+    "methods": [
+      {
+        "how": "wechat_contact",
+        "wechatId": "federll",
+        "note": "Add the host on WeChat to sign up"
+      },
+      {
+        "how": "walk_in",
+        "note": "¥50 at the door, one drink included"
+      }
+    ],
+    "bookAhead": false,
+    "pay": "¥50 at the door — includes one drink",
+    "note": "Music from 18:00, until late"
+  },
+  "faq": [
+    [
+      "Do I need to bring an instrument?",
+      "No. All instruments are provided — show up empty-handed and hop on stage."
+    ],
+    [
+      "Is there a cover charge?",
+      "¥50 at the door, and it includes one drink."
+    ],
+    [
+      "How do I sign up?",
+      "Add WeChat federll, or sign up on the night."
+    ]
+  ]
+}

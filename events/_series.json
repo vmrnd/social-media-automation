@@ -1,0 +1,86 @@
+{
+  "organizer": "federico-and-tango",
+  "type": "show",
+  "category": "Open Mic",
+  "tags": [],
+  "title": {
+    "en": "Kiremico Open Mic — <Venue>",
+    "zh": "Kiremico 开放麦 · <场地>"
+  },
+  "blurb": {
+    "en": "Kiremico's weekly open mic at <Venue> — instruments provided, professional photos, every Thursday.",
+    "zh": "Kiremico 每周开放麦 @ <场地>：乐器提供，专业摄影，每周四。"
+  },
+  "body": {
+    "en": "**Kiremico open mic at <Venue>, every Thursday.**\n\n- **20:00** — sign-up / 签到\n- **20:30** — music starts\n- Free entry — minimum one drink or food\n- Instruments provided — show up empty-handed\n- All levels welcome\n\nSign up by scanning the QR code on the poster, or add the host on WeChat: **federll**.\n\n**<Venue>** — <address>\n<metro>",
+    "zh": "**Kiremico 开放麦 @ <场地>，每周四**。\n\n- **20:00** 签到\n- **20:30** 演出开始\n- 免费入场，最低消费一份饮品或食物\n- 乐器提供，空手来就行\n- 新手老手都欢迎\n\n扫码海报上的二维码报名，或添加主持人微信：**federll**。\n\n**<场地>** — <中文地址>\n<地铁>"
+  },
+  "venue": "<venue-slug>",
+  "startsAt": "YYYY-MM-DD 20:00",
+  "recurrence": {
+    "kind": "weekly",
+    "days": [4],
+    "time": "20:00"
+  },
+  "timeTba": false,
+  "posterFromCover": false,
+  "priceText": "Free (min. 1 drink/food)",
+  "isFree": true,
+  "langs": ["English", "Chinese"],
+  "join": {
+    "methods": [
+      {
+        "how": "wechat_contact",
+        "wechatId": "federll",
+        "note": "Add the host on WeChat to sign up"
+      },
+      {
+        "how": "walk_in",
+        "note": "No ticket needed — minimum one drink or food"
+      }
+    ],
+    "bookAhead": false,
+    "pay": "Free entry — minimum one drink or food",
+    "note": "Sign-up opens at 20:00, music from 20:30"
+  },
+  "show": {
+    "format": "bar",
+    "zh": "开放麦",
+    "doors": "20:00",
+    "seating": "Standing & seated",
+    "bill": [
+      {
+        "name": "Federico & Tango",
+        "role": "Host"
+      }
+    ],
+    "sale": {
+      "status": "free"
+    },
+    "tiers": [],
+    "soldOutNights": [],
+    "policy": [],
+    "faq": [
+      [
+        "Do I need to bring an instrument?",
+        "No — all instruments are provided."
+      ]
+    ]
+  },
+  "hostSays": "A room full of people who play, a stage that's open to anyone, and someone shooting photos of every set. Same night, same room, every week.",
+  "faq": [
+    [
+      "Do I need to bring an instrument?",
+      "No. All instruments are provided — show up empty-handed and hop on stage."
+    ],
+    [
+      "Do I have to be good?",
+      "No. All levels are welcome ."
+    ],
+    [
+      "How do I sign up?",
+      "Add WeChat federll, or sign up on the night."
+    ]
+  ],
+  "confirmNew": false
+}

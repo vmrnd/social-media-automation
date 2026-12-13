@@ -1,0 +1,35 @@
+{
+  "organizer": "federico-and-tango",
+  "type": "show",
+  "category": "Open Mic",
+  "title": {
+    "en": "Kiremico Open Mic — Exit Babylon",
+    "zh": "Kiremico 开放麦 · Exit Babylon 出空间"
+  },
+  "blurb": {
+    "en": "Kiremico's open mic at Exit Babylon in Shekou — instruments provided, free entry, 7pm start.",
+    "zh": "Kiremico 开放麦 @ 蛇口 Exit Babylon 出空间：乐器提供，免费入场，晚上 7 点开始。"
+  },
+  "body": {
+    "en": "**Kiremico open mic at Exit Babylon 出空间**, an indie music space in Shekou.\n\n- **19:00** — music starts\n- Free entry — minimum one drink or food\n- Instruments provided — show up empty-handed\n- All levels welcome\n\nSign up on WeChat: **federll**.\n\n**Exit Babylon 出空间** — No. 3–15, Jinjishi Road, Phase 3, Nanhai Rose Garden, Shekou (next to OGGI Restaurant)\n广东省深圳市南山区蛇口南海玫瑰花园三期金世纪路3-15(OGGI餐厅隔壁)",
+    "zh": "**Kiremico 开放麦 @ Exit Babylon 出空间**，蛇口的独立音乐空间。\n\n- **19:00** 开始\n- 免费入场，最低消费一份饮品或食物\n- 乐器提供，空手来就行\n- 新手老手都欢迎\n\n微信报名：**federll**\n\n**Exit Babylon 出空间** — 广东省深圳市南山区蛇口南海玫瑰花园三期金世纪路3-15(OGGI餐厅隔壁)"
+  },
+  "venue": "exit-babylon",
+  "startsAt": "2026-11-12 19:00",
+  "priceText": "Free (min. 1 drink/food)",
+  "isFree": true,
+  "langs": ["English", "Chinese"],
+  "join": {
+    "methods": [
+      { "how": "wechat_contact", "wechatId": "federll", "note": "Add the host on WeChat to sign up" },
+      { "how": "walk_in", "note": "No ticket needed — minimum one drink or food" }
+    ],
+    "pay": "Free entry — minimum one drink or food"
+  },
+  "show": {
+    "format": "bar",
+    "doors": "19:00",
+    "bill": [{ "name": "Federico & Tango", "role": "Host" }],
+    "sale": { "status": "free" }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "organizer": "federico-and-tango",
+  "type": "show",
+  "category": "Open Mic",
+  "tags": [],
+  "title": {
+    "en": "Kiremico Open Mic — Exit Babylon",
+    "zh": "Kiremico 开放麦 · Exit Babylon 出空间"
+  },
+  "blurb": {
+    "en": "Kiremico's open mic at Exit Babylon in Shekou — instruments provided, 7pm till late, free entry.",
+    "zh": "Kiremico 开放麦 @ 蛇口 Exit Babylon 出空间：乐器提供，晚上 7 点到深夜，免费入场。"
+  },
+  "body": {
+    "en": "**Kiremico open mic at Exit Babylon 出空间**, an indie music space in Shekou.\n\n- **19:00** — music starts, until late\n- Free entry — minimum one drink or food\n- Instruments provided — show up empty-handed\n- Professional photos taken\n- All levels welcome\n\nSign up on WeChat: **federll**.\n\n**Exit Babylon 出空间** — No. 3–15, Jinjishi Road, Phase 3, Nanhai Rose Garden, Shekou (next to OGGI Restaurant)\n广东省深圳市南山区蛇口南海玫瑰花园三期金世纪路3-15(OGGI餐厅隔壁)",
+    "zh": "**Kiremico 开放麦 @ Exit Babylon 出空间**，蛇口的独立音乐空间。\n\n- **19:00** 开始，一直到深夜\n- 免费入场，最低消费一份饮品或食物\n- 乐器提供，空手来就行\n- 专业摄影师拍照\n- 新手老手都欢迎\n\n微信报名：**federll**\n\n**Exit Babylon 出空间** — 广东省深圳市南山区蛇口南海玫瑰花园三期金世纪路3-15(OGGI餐厅隔壁)"
+  },
+  "venue": "exit-babylon",
+  "startsAt": "2026-11-26 19:00",
+  "priceText": "Free (min. 1 drink/food)",
+  "isFree": true,
+  "langs": ["English", "Chinese"],
+  "join": {
+    "methods": [
+      {
+        "how": "wechat_contact",
+        "wechatId": "federll",
+        "note": "Add the host on WeChat to sign up"
+      },
+      {
+        "how": "walk_in",
+        "note": "No ticket needed — minimum one drink or food"
+      }
+    ],
+    "bookAhead": false,
+    "pay": "Free entry — minimum one drink or food",
+    "note": "Music from 19:00, until late"
+  },
+  "show": {
+    "format": "bar",
+    "zh": "周四开放麦",
+    "doors": "19:00",
+    "seating": "Standing & seated",
+    "bill": [
+      {
+        "name": "Federico & Tango",
+        "role": "Host"
+      }
+    ],
+    "sale": {
+      "status": "free"
+    },
+    "tiers": [],
+    "soldOutNights": [],
+    "policy": [],
+    "faq": [
+      [
+        "Do I need to bring an instrument?",
+        "No — all instruments are provided."
+      ]
+    ]
+  },
+  "hostSays": "A room full of people who play, a stage that's open to anyone, and someone shooting photos of every set. Thursday at Exit Babylon.",
+  "faq": [
+    [
+      "Do I need to bring an instrument?",
+      "No. All instruments are provided — show up empty-handed and hop on stage."
+    ],
+    [
+      "Do I have to be good?",
+      "No. All levels are welcome ."
+    ],
+    [
+      "How do I sign up?",
+      "Add WeChat federll, or sign up on the night."
+    ]
+  ]
+}

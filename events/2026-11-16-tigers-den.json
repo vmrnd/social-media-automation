@@ -1,0 +1,85 @@
+{
+  "organizer": "federico-and-tango",
+  "type": "show",
+  "category": "Open Mic",
+  "tags": [],
+  "title": {
+    "en": "Kiremico Open Mic — Tiger's Den",
+    "zh": "Kiremico 开放麦 · Tiger's Den"
+  },
+  "blurb": {
+    "en": "Kiremico's weekly open mic at Tiger's Den, Futian Sports Center North Gate — instruments provided, 8pm till late, every Monday.",
+    "zh": "Kiremico 每周开放麦 @ 福田体育公园北门 Tiger's Den：乐器提供，晚上 8 点到深夜，每周一。"
+  },
+  "body": {
+    "en": "**Kiremico open mic at Tiger's Den Bar & Cafe**, at the North Gate of Futian Sports Center.\n\n- **20:00** — music starts, until late\n- Free entry — minimum one drink or food\n- Instruments provided — show up empty-handed\n- Professional photos taken\n- All levels welcome\n\nEvery Monday. Sign up on WeChat: **federll**.\n\n**Tiger's Den Bar & Cafe** — 福田体育公园北门 / North Gate, Futian Sports Center, Futian.",
+    "zh": "**Kiremico 开放麦 @ Tiger's Den Bar & Cafe**，福田体育公园北门。\n\n- **20:00** 开始，一直到深夜\n- 免费入场，最低消费一份饮品或食物\n- 乐器提供，空手来就行\n- 专业摄影师拍照\n- 新手老手都欢迎\n\n每周一。微信报名：**federll**\n\n**Tiger's Den Bar & Cafe** — 福田体育公园北门。"
+  },
+  "venue": "tigers-den",
+  "startsAt": "2026-11-16 20:00",
+  "recurrence": {
+    "kind": "weekly",
+    "days": [1],
+    "time": "20:00"
+  },
+  "timeTba": false,
+  "posterFromCover": false,
+  "priceText": "Free (min. 1 drink/food)",
+  "isFree": true,
+  "langs": ["English", "Chinese"],
+  "join": {
+    "methods": [
+      {
+        "how": "wechat_contact",
+        "wechatId": "federll",
+        "note": "Add the host on WeChat to sign up"
+      },
+      {
+        "how": "walk_in",
+        "note": "No ticket needed — minimum one drink or food"
+      }
+    ],
+    "bookAhead": false,
+    "pay": "Free entry — minimum one drink or food",
+    "note": "Music from 20:00, until late"
+  },
+  "show": {
+    "format": "bar",
+    "zh": "周一开放麦",
+    "doors": "20:00",
+    "seating": "Standing & seated",
+    "bill": [
+      {
+        "name": "Federico & Tango",
+        "role": "Host"
+      }
+    ],
+    "sale": {
+      "status": "free"
+    },
+    "tiers": [],
+    "soldOutNights": [],
+    "policy": [],
+    "faq": [
+      [
+        "Do I need to bring an instrument?",
+        "No — all instruments are provided."
+      ]
+    ]
+  },
+  "hostSays": "A room full of people who play, a stage that's open to anyone, and someone shooting photos of every set. Every Monday at Tiger's Den.",
+  "faq": [
+    [
+      "Do I need to bring an instrument?",
+      "No. All instruments are provided — show up empty-handed and hop on stage."
+    ],
+    [
+      "Do I have to be good?",
+      "No. All levels are welcome ."
+    ],
+    [
+      "How do I sign up?",
+      "Add WeChat federll, or sign up on the night."
+    ]
+  ]
+}
